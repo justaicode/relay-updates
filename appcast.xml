@@ -9,6 +9,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Signed updates for Relay on macOS.</description>
         <language>en</language>
         <item>
+            <title>0.3.27</title>
+            <pubDate>Fri, 27 Nov 2026 11:53:59 +0200</pubDate>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>0.3.27</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Relay 0.3.27
+
+- Fixed currency conversions failing after the rate provider added cryptocurrency and other unsupported symbols to its response. Valid currencies such as AED and EUR now refresh normally.
+- Expired currency pairs refresh automatically even when their table was downloaded recently.
+- While refreshing, Relay shows progress instead of incorrectly asking you to connect to the internet. Refresh failures no longer assume you are offline.
+- A local cache-write failure no longer hides a successful conversion. Expired reference rates are still never shown as a current conversion.
+]]></description>
+            <enclosure url="https://github.com/justaicode/relay-updates/releases/download/v0.3.27/Relay-0.3.27-macOS.zip" length="4401044" type="application/octet-stream" sparkle:edSignature="QM1GnA2nbz3Cf28aeqLjnElYsIAPNXfnKsrzmJr/vNSpYCmZa8PRpNup7pLjlWtFckPL3zJ58xBpIF02fp/EAg=="/>
+        </item>
+        <item>
             <title>0.3.26</title>
             <pubDate>Wed, 04 Nov 2026 11:51:10 +0200</pubDate>
             <sparkle:version>32</sparkle:version>
@@ -38,26 +53,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/justaicode/relay-updates/releases/download/v0.3.25/Relay-0.3.25-macOS.zip" length="4378791" type="application/octet-stream" sparkle:edSignature="Ws56zHY9wLiiS9CAAgKdwTSezy/P7uuhpWWeNWJaul2volHfP2dL7PqnKxrgWTBDKOZaiRp8hGmWE+AVVx4VAw=="/>
         </item>
-        <item>
-            <title>0.3.24</title>
-            <pubDate>Sat, 24 Oct 2026 13:10:05 +0300</pubDate>
-            <sparkle:version>30</sparkle:version>
-            <sparkle:shortVersionString>0.3.24</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Relay 0.3.24
-
-- Compact screen recording controls beside the existing screenshot tools. Screenshot remains the default, with Draw selected for markup.
-- Record a screen, window, application, or selected area, including exact pixel coordinates.
-- Optional click indicators, system audio, microphone, and compression choices.
-- Pause and resume without keeping the paused time; Stop saves an MP4 to Desktop.
-
-Screen recording requires macOS 15 or later. Existing screenshot and markup features remain available on macOS 14.
-]]></description>
-            <enclosure url="https://github.com/justaicode/relay-updates/releases/download/v0.3.24/Relay-0.3.24-macOS.zip" length="4376204" type="application/octet-stream" sparkle:edSignature="5CCzQ4L3sU8A6aQeeblt5IMya/mbDHRiW97pYTHRr4b8wCbt03fxjJRddm3U6Fg8TvKOvOeAy6qwUSOzIXHIAg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: ueqrDE+eZGOhQSKknUlr8kqhTf4Yzmy/ESd2q/1B9k5oP61eWKaMUyazFXglv9k2Bn0mu3/vVmMaukJEyKXLAA==
-length: 3989
+edSignature: pZb0JOdU6AZ10/cBm1ALAXl+swb/3Z+MHtA9Y+7a+O1aA8ih3gZrNPaPq+J3DG1DVvzPFbVOo49K1TjD8fAFAw==
+length: 4059
 -->
